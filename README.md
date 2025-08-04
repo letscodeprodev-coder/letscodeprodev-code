@@ -15,7 +15,7 @@ Hi there! I'm a passionate Python developer who loves solving problems and build
 - 🔧 Obsessed with clean, fast, and useful Python projects  
 - 🎯 Always learning — and sharing it all on YouTube!
 
-I'm currently uploading projects and sharing tutorials on **[LetsCodePro](https://www.youtube.com/@LetsCodePro-w1c)** — my YouTube coding channel.
+I'm currently uploading projects and sharing tutorials on **[LetsCodePro](https://www.youtube.com/@LetsCodeProYT)** — my YouTube coding channel.
 
 ---
 
@@ -49,5 +49,5 @@ I'm currently uploading projects and sharing tutorials on **[LetsCodePro](https:
 
 ## 📬 Let's Connect
 
-- 📺 YouTube: [LetsCodePro](https://www.youtube.com/@LetsCodePro-w1c)
+- 📺 YouTube: [LetsCodePro](https://www.youtube.com/@LetsCodeProYT)
 - 🌐 Coming soon: Personal blog + Python utilities
