@@ -1,6 +1,6 @@
 <h1 align="center">👋 Hey, I'm Anmol</h1>
 <p align="center">
-  🐍 Python Developer • 💻 Self-Taught Coder • 🎥 YouTuber @ <a href="https://www.youtube.com/@LetsCodePro-w1c">LetsCodePro</a>
+  🐍 Python Developer • 💻 Self-Taught Coder • 🎥 YouTuber @ <a href="https://www.youtube.com/@LetsCodeProDev">LetsCodeProDev</a>
 </p>
 
 ---
@@ -15,7 +15,7 @@ Hi there! I'm a passionate Python developer who loves solving problems and build
 - 🔧 Obsessed with clean, fast, and useful Python projects  
 - 🎯 Always learning — and sharing it all on YouTube!
 
-I'm currently uploading projects and sharing tutorials on **[LetsCodePro](https://www.youtube.com/@LetsCodeProYT)** — my YouTube coding channel.
+I'm currently uploading projects and sharing tutorials on **[LetsCodeProDev](https://www.youtube.com/@LetsCodeProDev)** — my YouTube coding channel.
 
 ---
 
@@ -49,5 +49,5 @@ I'm currently uploading projects and sharing tutorials on **[LetsCodePro](https:
 
 ## 📬 Let's Connect
 
-- 📺 YouTube: [LetsCodePro](https://www.youtube.com/@LetsCodeProYT)
+- 📺 YouTube: [LetsCodeProDev](https://www.youtube.com/@LetsCodeProDev)
 - 🌐 Coming soon: Personal blog + Python utilities
